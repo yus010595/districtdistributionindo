@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DISTRICT DISTRIBUTION INDONESIA - Product Catalog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* Basic styling for layout */
+        body {font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f8f8f8;}
+        .topbar {background: #111; color: #fff; padding: 10px; text-align: right;}
+        .logo-nav {background: #fff; box-shadow: 0 2px 8px #eee; display: flex; align-items: center; padding: 10px 30px;}
+        .logo {font-size: 2em; font-weight: bold; flex: 1;}
+        .search-bar {flex: 2; display: flex; justify-content: flex-end;}
+        .search-bar input {width: 300px; padding: 8px; border-radius: 4px;}
+        nav {background: #222;}
+        .main-menu {display: flex; list-style: none; margin: 0; padding: 0;}
+        .main-menu > li {position:relative;}
+        .main-menu > li > a {color: #fff; text-decoration: none; padding: 15px 25px; display:block;}
+        .main-menu > li:hover {background: #333;}
+        .submenu {display:none; position:absolute; background:#fff; color:#222; left:0; top:45px; min-width:160px; box-shadow: 0 2px 8px #bbb; z-index:99;}
+        .main-menu > li:hover .submenu {display:block;}
+        .submenu li a {padding:12px 20px; color:#222; text-decoration:none; display:block;}
+        .submenu li a:hover {background:#f1f1f1;}
+        .catalog {display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin:40px 30px;}
+        .product-card {background: #fff; border-radius:8px; box-shadow:0 2px 12px #eee; padding:18px;}
+        .product-img {width: 100%; height: 160px; object-fit: contain; margin-bottom:12px;}
+        .product-group {font-size:0.95em; font-weight:600; color:#888; margin-bottom:4px;}
+        .product-name {font-size:1.1em; font-weight:bold; margin-bottom:8px;}
+        .product-prices {margin-bottom:8px;}
+        .product-price {font-weight:bold; color: #d42;}
+        .product-msrp {font-size:0.92em; color:#222;}
+        .whatsapp-btn {background:#25D366; color:#fff; padding:8px 18px; border-radius:20px; text-decoration:none; font-size:0.98em;}
+    </style>
+</head>
+<body>
+    <!-- Topbar with WhatsApp and contact info -->
+    <div class="topbar">
+        WhatsApp: <a href="https://wa.me/628123456789" style="color:#25D366;">082225245508</a> | Email: info@districtdistribution.id
+    </div>
+
+    <!-- Logo and search -->
+    <div class="logo-nav">
+        <div class="logo">DISTRICT DISTRIBUTION INDONESIA</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Type here to search products...">
+        </div>
+    </div>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <ul class="main-menu">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <a href="#">Kategori Produk ▾</a>
+                <ul class="submenu">
+                    <li><a href="group-liquids.html">Liquids</a></li>
+                    <li><a href="group-devices.html">Devices</a></li>
+                    <li><a href="group-accessories.html">Accessories</a></li>
+                    <li><a href="group-atomizers.html">Atomizers</a></li>
+                    <li><a href="group-battery.html">Battery & Chargers</a></li>
+                    <li><a href="group-coils.html">Coils</a></li>
+                    <li><a href="group-containers.html">Containers</a></li>
+                </ul>
+            </li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="contact.html">Kontak Kami</a></li>
+        </ul>
+    </nav>
+
+    <!-- Banner or hero image (optional) -->
+    <div style="margin: 30px;">
+        <img src="banner-ddi.png" alt="DISTRICT Banner" style="max-width: 100%; border-radius:12px;">
+    </div>
+
+    <!-- Product Catalog Grid -->
+    <main>
+        <div class="catalog">
+            <!-- Example product card (duplicate for more products) -->
+            <div class="product-card">
+                <img src="product1.jpg" alt="Product 1" class="product-img">
+                <div class="product-group">Devices</div>
+                <div class="product-name">Mod Pod Max 220W</div>
+                <div class="product-prices">
+                    <div class="product-price">Harga Distributor: Rp 800.000</div>
+                    <div class="product-msrp">Harga Nasional / MSRP: Rp 950.000</div>
+                </div>
+                <a class="whatsapp-btn" href="https://wa.me/6281294978886?text=Halo%20saya%20mau%20beli%20Mod%20Pod%20Max%20220W">Beli via WhatsApp</a>
+            </div>
+            <div class="product-card">
+                <img src="product2.jpg" alt="Product 2" class="product-img">
+                <div class="product-group">Liquids</div>
+                <div class="product-name">Saltnic Mango Blast</div>
+                <div class="product-prices">
+                    <div class="product-price">Harga Distributor: Rp 130.000</div>
+                    <div class="product-msrp">Harga Nasional / MSRP: Rp 165.000</div>
+                </div>
+                <a class="whatsapp-btn" href="https://wa.me/628123456789?text=Halo%20saya%20mau%20beli%20Saltnic%20Mango%20Blast">Beli via WhatsApp</a>
+            </div>
+            <!-- ... Add more product cards ... -->
+        </div>
+    </main>
+</body>
+</html>
